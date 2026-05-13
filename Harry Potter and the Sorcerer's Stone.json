@@ -1,0 +1,10 @@
+{
+  "id": "5a604bc6-2f30-4f1d-be9d-2a1d1e1dce78",
+  "created_at": "2026-05-13T13:56:00.616748",
+  "updated_at": "2026-05-13T13:56:00.616750",
+  "title": "Harry Potter and the Sorcerer's Stone",
+  "author": "J.K. Rowling",
+  "year": 1997,
+  "genre": "Fantasy",
+  "is_borrowed": false
+}

@@ -1,0 +1,10 @@
+{
+  "id": "41ad07c1-a633-474b-b81f-6af26ba81312",
+  "created_at": "2026-05-13T13:56:00.616733",
+  "updated_at": "2026-05-13T13:56:00.616736",
+  "title": "Pride and Prejudice",
+  "author": "Jane Austen",
+  "year": 1813,
+  "genre": "Romance",
+  "is_borrowed": true
+}
